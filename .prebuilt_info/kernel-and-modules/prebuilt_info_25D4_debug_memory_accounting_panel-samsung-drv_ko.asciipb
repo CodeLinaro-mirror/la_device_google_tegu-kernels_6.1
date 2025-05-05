@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "13285383"
+    target: "tegu_debug_memory_accounting"
+    source_file: "panel-samsung-drv.ko"
+  }
+  dest_file: "25D4/debug_memory_accounting/panel-samsung-drv.ko"
+  version: "13285383"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/tegu-kernels/6.1"
+}

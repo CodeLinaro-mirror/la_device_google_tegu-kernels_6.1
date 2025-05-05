@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12362044"
+    target: "tegu_debug_memory_accounting"
+    source_file: "sts4x_ambient_i2c.ko"
+  }
+  dest_file: "25D4/debug_memory_accounting/sts4x_ambient_i2c.ko"
+  version: "12362044"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/tegu-kernels/6.1"
+}

@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "13285383"
+    target: "tegu_debug_api"
+    source_file: "l2tp_core.ko"
+  }
+  dest_file: "25D4/debug_api/l2tp_core.ko"
+  version: "13285383"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/tegu-kernels/6.1"
+}

@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "13285383"
+    target: "tegu_kasan"
+    source_file: "mali_kutf_clk_rate_trace_test_portal.ko"
+  }
+  dest_file: "25D4/kasan/mali_kutf_clk_rate_trace_test_portal.ko"
+  version: "13285383"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/tegu-kernels/6.1"
+}

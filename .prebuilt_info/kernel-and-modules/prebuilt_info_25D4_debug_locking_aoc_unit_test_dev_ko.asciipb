@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "13285383"
+    target: "tegu_debug_locking"
+    source_file: "aoc_unit_test_dev.ko"
+  }
+  dest_file: "25D4/debug_locking/aoc_unit_test_dev.ko"
+  version: "13285383"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/tegu-kernels/6.1"
+}
